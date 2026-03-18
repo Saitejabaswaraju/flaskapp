@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Home — Flask App{% endblock %}
+
+{% block content %}
+
+<!-- ── Hero ── -->
+<section class="hero">
+  <p class="hero-label">Welcome to FlaskApp</p>
+  <h1>Build things that <em>matter.</em></h1>
+  <p>
+    A clean, professional Flask starter — crafted with care, structured for
+    growth, and ready for whatever you ship next.
+  </p>
+</section>
+
+<!-- ── Feature Cards ── -->
+<section class="content">
+  <h2 class="section-heading">What's inside</h2>
+  <p class="section-sub">
+    Everything you need to start a production-ready Flask project, without the clutter.
+  </p>
+
+  <div class="card-grid">
+    <div class="card">
+      <p class="card-num">01</p>
+      <h3>Flask Routing</h3>
+      <p>Clean URL routing with <code>render_template</code>, keeping logic and presentation neatly separated.</p>
+    </div>
+    <div class="card">
+      <p class="card-num">02</p>
+      <h3>Jinja2 Templates</h3>
+      <p>A shared <code>base.html</code> layout with block inheritance — write navigation once, use it everywhere.</p>
+    </div>
+    <div class="card">
+      <p class="card-num">03</p>
+      <h3>Static Assets</h3>
+      <p>Organised <code>static/css/</code> folder wired with <code>url_for</code> for cache-busting paths.</p>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

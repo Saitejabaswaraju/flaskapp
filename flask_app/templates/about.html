@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}About — Flask App{% endblock %}
+
+{% block content %}
+
+<!-- ── Hero ── -->
+<section class="hero">
+  <p class="hero-label">About this project</p>
+  <h1>Crafted with <em>purpose.</em></h1>
+  <p>
+    This project demonstrates professional Flask conventions — from blueprint-ready
+    structure to clean template inheritance — so you can build confidently from day one.
+  </p>
+</section>
+
+<!-- ── Bio / Info ── -->
+<section class="content">
+  <h2 class="section-heading">The Stack</h2>
+  <p class="section-sub">Simple, proven, and battle-tested for real-world applications.</p>
+
+  <div class="bio-grid">
+    <div>
+      <p>
+        Flask is a micro web framework written in Python. It is designed to keep the
+        core simple but extensible — you add only what you need, when you need it.
+        Paired with Jinja2 templates and a clear project structure, it becomes a
+        powerful foundation for any web application.
+      </p>
+
+      <div class="stat-row">
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Pages</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Base Layout</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">0</div>
+          <div class="stat-label">Dependencies beyond Flask</div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <p>
+        The template hierarchy uses a single <code>base.html</code> that every
+        page extends. Navigation state is passed from the route as a context
+        variable, making the active link purely data-driven — no JavaScript required.
+      </p>
+      <p style="margin-top:1rem;">
+        CSS is served through Flask's <code>url_for('static', …)</code> helper,
+        which automatically appends a cache-busting query string in production mode,
+        keeping assets fresh without extra tooling.
+      </p>
+    </div>
+  </div>
+
+  <hr class="rule" />
+
+  <h2 class="section-heading">Project Structure</h2>
+  <p class="section-sub">Organised for clarity and easy extension.</p>
+
+  <div class="card-grid" style="margin-top:2rem;">
+    <div class="card">
+      <p class="card-num">app.py</p>
+      <h3>Application Entry</h3>
+      <p>Route definitions, app factory, and <code>debug=True</code> guard — all in one readable file.</p>
+    </div>
+    <div class="card">
+      <p class="card-num">templates/</p>
+      <h3>Jinja2 Views</h3>
+      <p>Base layout plus per-page templates using <code>{% raw %}{% extends %}{% endraw %}</code> and <code>{% raw %}{% block %}{% endraw %}</code> tags.</p>
+    </div>
+    <div class="card">
+      <p class="card-num">static/</p>
+      <h3>CSS & Assets</h3>
+      <p>Organised sub-folder structure ready for adding JS, images, and fonts as the project grows.</p>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
